@@ -15,7 +15,7 @@ Official implementation of **Native Autoregressive Few-step Video Diffusion Mode
 
 <sup>1</sup> HKU MMlab &nbsp;&nbsp; <sup>2</sup> Joy Future Academy, JD
 
-[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg)]()
+[![arXiv](https://img.shields.io/badge/arXiv-2612.04334-b31b1b.svg)](https://arxiv.org/abs/2612.04334)
 [![Project Page](https://img.shields.io/badge/Project-Page-4c71f2.svg)](https://native-ar-video.github.io/)
 [![HF Papers](https://img.shields.io/badge/%F0%9F%A4%97-HF%20Papers-FFD21E.svg)](https://huggingface.co/papers)
 
@@ -76,6 +76,10 @@ Coming soon.
   author = {Haoyu Wu and Weiyang Jin and Sijin Chen and Jun-hao Zhuang and
             Yaowei Li and Zihan Su and Songchun Zhang and Yuming Li and
             Zeyue Xue and Xihui Liu},
-  year = {2026}
+  year = {2026},
+  eprint = {2612.04334},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2612.04334}
 }
 ```
