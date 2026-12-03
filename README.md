@@ -17,7 +17,7 @@ Official implementation of **Native Autoregressive Few-step Video Diffusion Mode
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.04334-b31b1b.svg)](https://arxiv.org/abs/2612.04334)
 [![Project Page](https://img.shields.io/badge/Project-Page-4c71f2.svg)](https://native-ar-video.github.io/)
-[![HF Papers](https://img.shields.io/badge/%F0%9F%A4%97-HF%20Papers-FFD21E.svg)](https://huggingface.co/papers)
+[![HF Papers](https://img.shields.io/badge/%F0%9F%A4%97-HF%20Papers-FFD21E.svg)](https://huggingface.co/papers/2612.04334)
 
 ## Abstract
 
