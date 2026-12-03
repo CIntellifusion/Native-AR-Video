@@ -3,7 +3,7 @@
 Official implementation of **Native Autoregressive Few-step Video Diffusion Model**.
 
 [Haoyu Wu](https://cintellifusion.github.io/)<sup>1</sup>,
-[Weiyang Jin](https://waynejin0918.github.io/home/)<sup>1</sup>,
+[Weiyang Jin](https://waynejin0918.github.io/home/)<sup>1,†</sup>,
 [Sijin Chen](https://ch3cook-fdu.github.io/)<sup>1</sup>,
 [Jun-hao Zhuang](https://zhuang2002.github.io/)<sup>2</sup>,
 [Yaowei Li](https://yaoweili22.github.io/)<sup>2</sup>,
@@ -11,9 +11,11 @@ Official implementation of **Native Autoregressive Few-step Video Diffusion Mode
 [Songchun Zhang](https://franklinz233.github.io/)<sup>2</sup>,
 [Yuming Li](https://yuming.li/)<sup>2</sup>,
 [Zeyue Xue](https://xuezeyue.github.io/)<sup>2</sup>,
-[Xihui Liu](https://xh-liu.github.io/)<sup>1</sup>
+[Xihui Liu](https://xh-liu.github.io/)<sup>1,*</sup>
 
 <sup>1</sup> HKU MMlab &nbsp;&nbsp; <sup>2</sup> Joy Future Academy, JD
+
+<sup>†</sup> Project leader &nbsp;&nbsp; <sup>*</sup> Corresponding author
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.04334-b31b1b.svg)](https://arxiv.org/abs/2612.04334)
 [![Project Page](https://img.shields.io/badge/Project-Page-4c71f2.svg)](https://native-ar-video.github.io/)
